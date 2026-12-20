@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>16 December | My Princess</title>
+<meta name="claude:search" content="A cute lofi dusk-sky birthday-style wish page for a best friend on 16 December. Opens with a 3D envelope, then shows a tilting 3D polaroid photo of two shadows holding hands, flip cards, floating hearts and petals, and a spinning vinyl music player. Pastel purple and pink, dreamy and animated.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="moon"></div>
+<div class="cloud" style="top:14%;animation-duration:70s"></div>
+<div class="cloud" style="top:38%;animation-duration:110s;animation-delay:-40s;opacity:.7"></div>
+<canvas id="cv"></canvas>
+
+<div id="ov"><div style="text-align:center">
+  <div class="envw" id="envw"><div class="env"><div class="lt">for you 💌</div><div class="fr"></div><div class="fp"></div><div class="seal">♥</div></div></div>
+  <div class="tap">tap to open ♡</div>
+</div></div>
+
+<main>
+  <section id="s1" class="in">
+    <p class="small">16 Tareekh Thi ✦</p>
+    <h1>16 December</h1>
+    <p class="small" style="font-size:30px">for my princess ♡</p>
+    <div class="sc" id="sc">
+      <div class="float"><div class="pol" id="pol">
+        <div class="tape"></div>
+        <img alt="Shadows of two best friends holding hands on a sunlit path" src="assets/photo.jpg">
+        <div class="cap">me &amp; my princess ♡</div>
+        <span class="fl" style="top:-18px;left:-14px">💖</span><span class="fl" style="top:40%;right:-22px;animation-delay:-1s">✨</span><span class="fl" style="bottom:20px;left:-20px;animation-delay:-2s">🌸</span>
+      </div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three things you are</h2>
+    <p class="lead">tap a card ♡</p>
+    <div class="cards">
+      <div class="card" tabindex="0"><div class="ci"><div class="fa">My Bestie<small>tap me</small></div><div class="ba">The one I can tell everything to, and she still stays.</div></div></div>
+      <div class="card" tabindex="0"><div class="ci"><div class="fa">My Best Friend<small>tap me</small></div><div class="ba">Every good day is better and every bad day is lighter with you.</div></div></div>
+      <div class="card" tabindex="0"><div class="ci"><div class="fa">My Princess<small>tap me</small></div><div class="ba">The name I’ve always called you, because that’s how you’ll always feel to me.</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="note">Every road feels shorter when you’re walking next to me. Thank you for being my person. I’m so glad it’s you. Stay mine, always. ♡</div>
+    <div class="sig">forever your bestie 🌙</div>
+  </section>
+</main>
+
+<div class="pl" id="pl">
+  <div class="vin"></div>
+  <div class="mid"><div class="ti">16 Tareekh Thi</div>
+    <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <input type="range" id="sk" min="0" max="100" value="0" step="0.1" aria-label="Seek"></div>
+  <button id="pb" aria-label="Play or pause">▶</button>
+</div>
+<audio id="a" loop preload="auto" src="assets/song.mp3"></audio>
+
+<script src="script.js"></script>
+</body></html>
